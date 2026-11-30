@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:30:01.119932+00:00",
+  "updated_at": "2026-11-30T20:45:02.029844+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -303,7 +303,7 @@
       "phase": null
     },
     {
-      "id": "1167280",
+      "id": "1167314",
       "name": "bash",
       "state": "RUNNING",
       "partition": "VM-CPU",
@@ -311,7 +311,7 @@
       "gpu": null,
       "cpus": 32,
       "workload_type": "gpu",
-      "elapsed": "9:57",
+      "elapsed": "13:35",
       "scheduled_start": null,
       "reason": null,
       "epoch": 0,
