@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T14:00:01.929612+00:00",
+  "updated_at": "2026-11-30T14:15:01.903043+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -189,6 +189,31 @@
       "elapsed": "0:00",
       "scheduled_start": "2026-12-02T03:41:03",
       "reason": "(Priority)",
+      "epoch": 0,
+      "total_epochs": 0,
+      "eta": null,
+      "loss": null,
+      "eval_epoch": null,
+      "recall": null,
+      "precision": null,
+      "chamfer": null,
+      "progress_current": 0,
+      "progress_total": 0,
+      "progress_label": "训练进度",
+      "phase": null
+    },
+    {
+      "id": "1165931",
+      "name": "python",
+      "state": "RUNNING",
+      "partition": "VM-CPU",
+      "node": "spcc-cld-05",
+      "gpu": null,
+      "cpus": 16,
+      "workload_type": "gpu",
+      "elapsed": "0:38",
+      "scheduled_start": null,
+      "reason": null,
       "epoch": 0,
       "total_epochs": 0,
       "eta": null,
