@@ -1,32 +1,7 @@
 {
-  "updated_at": "2026-12-01T10:15:01.861244+00:00",
+  "updated_at": "2026-12-01T10:30:01.968616+00:00",
   "refresh_seconds": 900,
   "jobs": [
-    {
-      "id": "1170538",
-      "name": "Q_C0012_Dstar",
-      "state": "RUNNING",
-      "partition": "DEF",
-      "node": "lcpcc-072",
-      "gpu": null,
-      "cpus": 16,
-      "workload_type": "gpu",
-      "elapsed": "1:49:52",
-      "scheduled_start": null,
-      "reason": null,
-      "epoch": 0,
-      "total_epochs": 0,
-      "eta": null,
-      "loss": null,
-      "eval_epoch": null,
-      "recall": null,
-      "precision": null,
-      "chamfer": null,
-      "progress_current": 0,
-      "progress_total": 0,
-      "progress_label": "训练进度",
-      "phase": null
-    },
     {
       "id": "1169561",
       "name": "pf_base",
