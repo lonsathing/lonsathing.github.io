@@ -1,32 +1,7 @@
 {
-  "updated_at": "2026-12-05T13:45:01.595881+00:00",
+  "updated_at": "2026-12-05T14:00:01.408788+00:00",
   "refresh_seconds": 900,
   "jobs": [
-    {
-      "id": "1166542",
-      "name": "v7d_D_s42",
-      "state": "RUNNING",
-      "partition": "GPU-1",
-      "node": "spcc-a40g07",
-      "gpu": "A40",
-      "cpus": 26,
-      "workload_type": "gpu",
-      "elapsed": "1-13:53:17",
-      "scheduled_start": null,
-      "reason": null,
-      "epoch": 39,
-      "total_epochs": 40,
-      "eta": "2026-12-05T14:41:47.946887+00:00",
-      "loss": 2.231387181944317,
-      "eval_epoch": 30,
-      "recall": 0.34255177694244276,
-      "precision": 0.3225984492627618,
-      "chamfer": 0.014221049507113576,
-      "progress_current": 39,
-      "progress_total": 40,
-      "progress_label": "训练进度",
-      "phase": null
-    },
     {
       "id": "1166544",
       "name": "v7d_D_s2024",
