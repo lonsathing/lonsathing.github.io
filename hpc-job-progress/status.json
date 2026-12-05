@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:15:01.851580+00:00",
+  "updated_at": "2026-12-05T17:30:01.478079+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -139,6 +139,31 @@
       "elapsed": "0:00",
       "scheduled_start": "2026-12-07T03:41:24",
       "reason": "(Priority)",
+      "epoch": 0,
+      "total_epochs": 0,
+      "eta": null,
+      "loss": null,
+      "eval_epoch": null,
+      "recall": null,
+      "precision": null,
+      "chamfer": null,
+      "progress_current": 0,
+      "progress_total": 0,
+      "progress_label": "训练进度",
+      "phase": null
+    },
+    {
+      "id": "1221546",
+      "name": "gate1_run_dev7.sh",
+      "state": "RUNNING",
+      "partition": "VM-CPU",
+      "node": "spcc-cld-05",
+      "gpu": null,
+      "cpus": 32,
+      "workload_type": "gpu",
+      "elapsed": "8:15",
+      "scheduled_start": null,
+      "reason": null,
       "epoch": 0,
       "total_epochs": 0,
       "eta": null,
