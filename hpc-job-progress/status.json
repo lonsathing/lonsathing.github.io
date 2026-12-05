@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T19:45:01.661726+00:00",
+  "updated_at": "2026-12-05T20:00:01.296891+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -161,7 +161,7 @@
       "gpu": null,
       "cpus": 32,
       "workload_type": "gpu",
-      "elapsed": "2:23:15",
+      "elapsed": "2:38:15",
       "scheduled_start": null,
       "reason": null,
       "epoch": 0,
