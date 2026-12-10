@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:15:01.139569+00:00",
+  "updated_at": "2026-12-10T04:30:01.248192+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -114,7 +114,7 @@
       "cpu_total": 1040,
       "gpu_total": 40,
       "gpu_idle": 0,
-      "pending": 99,
+      "pending": 100,
       "running": 29,
       "cpu_load_per_core": 0.06
     },
@@ -123,7 +123,7 @@
       "nodes": 10,
       "idle_nodes": 0,
       "unavailable_nodes": 2,
-      "cpu_allocated": 360,
+      "cpu_allocated": 378,
       "cpu_idle": 88,
       "cpu_total": 520,
       "gpu_total": 20,
@@ -151,7 +151,7 @@
       "nodes": 10,
       "idle_nodes": 0,
       "unavailable_nodes": 2,
-      "cpu_allocated": 360,
+      "cpu_allocated": 378,
       "cpu_idle": 88,
       "cpu_total": 520,
       "gpu_total": 20,
@@ -198,8 +198,8 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 209,
-      "running": 135,
+      "pending": 206,
+      "running": 132,
       "cpu_load_per_core": 0.93
     },
     {
@@ -352,8 +352,8 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 130,
-      "running": 88,
+      "pending": 129,
+      "running": 89,
       "cpu_load_per_core": 0.93
     },
     {
@@ -380,8 +380,8 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 35,
-      "running": 6,
+      "pending": 61,
+      "running": 8,
       "cpu_load_per_core": 0.93
     },
     {
