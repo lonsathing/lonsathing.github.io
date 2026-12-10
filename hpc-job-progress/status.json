@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:45:01.244252+00:00",
+  "updated_at": "2026-12-10T04:00:01.207684+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -130,7 +130,7 @@
       "gpu_idle": 0,
       "pending": 133,
       "running": 17,
-      "cpu_load_per_core": 0.07
+      "cpu_load_per_core": 0.06
     },
     {
       "name": "GPU-L",
@@ -158,7 +158,7 @@
       "gpu_idle": 0,
       "pending": 9,
       "running": 2,
-      "cpu_load_per_core": 0.07
+      "cpu_load_per_core": 0.06
     },
     {
       "name": "GPU-S",
@@ -186,7 +186,7 @@
       "gpu_idle": 0,
       "pending": 5,
       "running": 4,
-      "cpu_load_per_core": 0.04
+      "cpu_load_per_core": 0.03
     },
     {
       "name": "DEF",
@@ -198,8 +198,8 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 210,
-      "running": 136,
+      "pending": 206,
+      "running": 137,
       "cpu_load_per_core": 0.93
     },
     {
@@ -352,7 +352,7 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 132,
+      "pending": 131,
       "running": 87,
       "cpu_load_per_core": 0.93
     },
@@ -380,8 +380,8 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 34,
-      "running": 3,
+      "pending": 36,
+      "running": 4,
       "cpu_load_per_core": 0.93
     },
     {
