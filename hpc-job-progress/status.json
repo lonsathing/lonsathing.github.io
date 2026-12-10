@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:00:01.675842+00:00",
+  "updated_at": "2026-12-10T01:15:01.553784+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -198,8 +198,8 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 195,
-      "running": 140,
+      "pending": 197,
+      "running": 136,
       "cpu_load_per_core": 0.92
     },
     {
@@ -310,8 +310,8 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 0,
-      "running": 39,
+      "pending": 1,
+      "running": 40,
       "cpu_load_per_core": 0.92
     },
     {
@@ -352,7 +352,7 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 123,
+      "pending": 126,
       "running": 80,
       "cpu_load_per_core": 0.92
     },
@@ -366,7 +366,7 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 50,
+      "pending": 53,
       "running": 30,
       "cpu_load_per_core": 0.92
     },
@@ -380,8 +380,8 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 35,
-      "running": 4,
+      "pending": 32,
+      "running": 7,
       "cpu_load_per_core": 0.92
     },
     {
