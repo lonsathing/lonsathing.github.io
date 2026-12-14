@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:30:01.747023+00:00",
+  "updated_at": "2026-12-14T16:45:01.243412+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -117,7 +117,7 @@
       "cpu_total": 1040,
       "gpu_total": 40,
       "gpu_idle": 0,
-      "pending": 19,
+      "pending": 20,
       "running": 3,
       "cpu_load_per_core": 0.06
     },
@@ -131,7 +131,7 @@
       "cpu_total": 520,
       "gpu_total": 20,
       "gpu_idle": 0,
-      "pending": 19,
+      "pending": 20,
       "running": 1,
       "cpu_load_per_core": 0.08
     },
@@ -161,7 +161,7 @@
       "gpu_idle": 0,
       "pending": 13,
       "running": 4,
-      "cpu_load_per_core": 0.15
+      "cpu_load_per_core": 0.27
     },
     {
       "name": "DEF",
@@ -173,7 +173,7 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 191,
+      "pending": 190,
       "running": 157,
       "cpu_load_per_core": 0.92
     },
@@ -285,8 +285,8 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 43,
-      "running": 39,
+      "pending": 38,
+      "running": 41,
       "cpu_load_per_core": 0.92
     },
     {
@@ -355,8 +355,8 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 68,
-      "running": 8,
+      "pending": 67,
+      "running": 9,
       "cpu_load_per_core": 0.92
     },
     {
@@ -371,7 +371,7 @@
       "gpu_idle": null,
       "pending": 2,
       "running": 3,
-      "cpu_load_per_core": 0.04
+      "cpu_load_per_core": 0.05
     },
     {
       "name": "VM-LM",
