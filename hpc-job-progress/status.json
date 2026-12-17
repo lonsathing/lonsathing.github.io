@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:45:01.775167+00:00",
+  "updated_at": "2026-12-17T04:00:01.937398+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -341,7 +341,7 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 49,
+      "pending": 50,
       "running": 17,
       "cpu_load_per_core": 0.7
     },
@@ -355,7 +355,7 @@
       "cpu_total": 31744,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 141,
+      "pending": 142,
       "running": 0,
       "cpu_load_per_core": 0.7
     },
