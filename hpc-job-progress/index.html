@@ -97,7 +97,7 @@
   </nav>
   <section id="mine" aria-label="我的作业">
     <div class="toolbar">
-      <input id="search" type="search" aria-label="搜索作业" placeholder="作业名、ID 或节点">
+      <input id="search" type="search" aria-label="搜索作业" placeholder="项目、作业名、ID 或节点">
       <select id="kind" aria-label="资源类型"><option value="all">全部类型</option><option value="cpu">CPU</option><option value="gpu">GPU</option></select>
       <select id="state" aria-label="作业状态"><option value="all">全部状态</option><option value="RUNNING">运行中</option><option value="PENDING">排队中</option><option value="other">其他状态</option></select>
       <select id="order" aria-label="排序"><option value="default">状态排序</option><option value="eta">预计时间最早</option><option value="progress">进度最高</option></select>
@@ -152,6 +152,16 @@ function progressOf(job) {
   return {completed, total, fraction: completed / total};
 }
 
+function cpuStats(job) {
+  const period = job.cpu_window ? `近 ${Math.round(job.cpu_window / 60)} 分钟` : '启动以来';
+  const activity = job.activity ? `<strong class="${job.activity === '计算活跃' ? 'running' : 'pending'}">${escapeHtml(job.activity)}</strong>` : '';
+  const cpu = Number.isFinite(job.cpu_percent)
+    ? `<span>CPU ${period}平均 ${job.cpu_percent.toFixed(1)}%</span>` : '<span>CPU 采样暂不可用</span>';
+  const mem = n => Number.isFinite(n) ? n.toFixed(2) : '未知';
+  const peak = Number.isFinite(job.task_peak_gib) ? `<span>单任务峰值 ${mem(job.task_peak_gib)} GiB</span>` : '';
+  return `<div class="metrics">${activity}${cpu}<span>内存 RSS ${mem(job.rss_gib)} / 已分配 ${mem(job.allocated_gib)} GiB</span>${peak}</div>`;
+}
+
 function renderJob(job) {
   const cpu = typeOf(job) === 'cpu';
   const resource = cpu ? `${count(job.cpus)} 核 CPU` : (job.gpu || 'GPU');
@@ -163,6 +173,7 @@ function renderJob(job) {
   const facts = job.state === 'PENDING' ? [] : [
     job.elapsed ? `<span>已运行 ${escapeHtml(job.elapsed)}</span>` : '',
     job.phase ? `<span>阶段 ${escapeHtml(job.phase)}</span>` : '',
+    Number.isFinite(job.failed) ? `<span class="${job.failed ? 'pending' : ''}">失败 ${count(job.failed)}</span>` : '',
     cpu ? reported : '',
     Number.isFinite(job.samples_active) ? `<span>报告时处理中 ${count(job.samples_active)} · 待处理 ${count(job.samples_queued)}</span>` : '',
     job.eval_epoch ? `<span>评估 epoch ${count(job.eval_epoch)}</span>` : '',
@@ -171,13 +182,14 @@ function renderJob(job) {
   const details = facts.filter(Boolean).join('');
   return `<article class="job">
     <div class="job-top">
-      <div><h3>${escapeHtml(job.name)}</h3><p class="muted">${[job.id, job.partition, job.node, resource].filter(Boolean).map(escapeHtml).join(' · ')}</p></div>
+      <div><h3>${[job.project, job.name].filter(Boolean).map(escapeHtml).join(' · ')}</h3><p class="muted">${[job.id, job.partition, job.node, resource].filter(Boolean).map(escapeHtml).join(' · ')}</p></div>
       <div><div class="state ${stateClass}">${escapeHtml(statusLabel[job.state] || job.state)}</div>
       <p class="muted">${job.state === 'PENDING' ? '预计开始' : '预计结束'} ${when(estimate(job))}</p></div>
     </div>
     ${progress ? `<div class="progress-label"><span>${label}</span><strong>${count(progress.completed)} / ${count(progress.total)} · ${(progress.fraction * 100).toFixed(1)}%</strong></div>
       <progress class="${cpu ? 'cpu' : ''}" aria-label="${label}" max="${progress.total}" value="${progress.completed}"></progress>` : ''}
     ${job.state === 'RUNNING' && !progress ? '<p class="metrics">暂无可读的进度</p>' : ''}
+    ${cpu && job.state === 'RUNNING' ? cpuStats(job) : ''}
     ${job.state === 'PENDING' && job.reason ? `<p class="metrics">排队原因 ${escapeHtml(job.reason)}</p>` : ''}
     ${details ? `<div class="metrics">${details}</div>` : ''}
   </article>`;
@@ -192,7 +204,7 @@ function renderJobs() {
   const jobs = snapshot.jobs.filter(job => {
     if (kind !== 'all' && typeOf(job) !== kind) return false;
     if (state === 'other' ? statusRank(job.state) !== 2 : state !== 'all' && job.state !== state) return false;
-    return [job.name, job.id, job.node, job.partition].some(value => String(value ?? '').toLowerCase().includes(query));
+    return [job.project, job.name, job.id, job.node, job.partition].some(value => String(value ?? '').toLowerCase().includes(query));
   });
   jobs.sort((a, b) => {
     if (order === 'eta') return (Date.parse(estimate(a)) || Infinity) - (Date.parse(estimate(b)) || Infinity);
