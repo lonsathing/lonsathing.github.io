@@ -174,7 +174,9 @@ function renderJob(job) {
     job.elapsed ? `<span>已运行 ${escapeHtml(job.elapsed)}</span>` : '',
     job.phase ? `<span>阶段 ${escapeHtml(job.phase)}</span>` : '',
     Number.isFinite(job.failed) ? `<span class="${job.failed ? 'pending' : ''}">失败 ${count(job.failed)}</span>` : '',
-    cpu ? reported : '',
+    reported,
+    job.progress_source ? `<span>来源 ${escapeHtml(job.progress_source)}</span>` : '',
+    Number.isFinite(job.progress_rate) ? `<span>速度 ${Number(job.progress_rate.toPrecision(3))} ${label === '日志百分比' ? '百分点' : '单位'}/秒</span>` : '',
     Number.isFinite(job.samples_active) ? `<span>报告时处理中 ${count(job.samples_active)} · 待处理 ${count(job.samples_queued)}</span>` : '',
     job.eval_epoch ? `<span>评估 epoch ${count(job.eval_epoch)}</span>` : '',
     metric('loss', job.loss), metric('recall', job.recall), metric('precision', job.precision), metric('chamfer', job.chamfer)
