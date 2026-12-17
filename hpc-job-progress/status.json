@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:45:01.795589+00:00",
+  "updated_at": "2026-12-17T01:00:01.069372+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -105,7 +105,7 @@
       "gpu_idle": 0,
       "pending": 122,
       "running": 18,
-      "cpu_load_per_core": 0.13
+      "cpu_load_per_core": 0.12
     },
     {
       "name": "GPU-L",
@@ -133,7 +133,7 @@
       "gpu_idle": 0,
       "pending": 21,
       "running": 2,
-      "cpu_load_per_core": 0.13
+      "cpu_load_per_core": 0.12
     },
     {
       "name": "GPU-S",
