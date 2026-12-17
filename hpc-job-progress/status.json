@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:15:01.688362+00:00",
+  "updated_at": "2026-12-17T01:30:01.287498+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -89,9 +89,9 @@
       "cpu_total": 1040,
       "gpu_total": 40,
       "gpu_idle": 0,
-      "pending": 91,
+      "pending": 90,
       "running": 28,
-      "cpu_load_per_core": 0.06
+      "cpu_load_per_core": 0.07
     },
     {
       "name": "GPU-1A",
@@ -103,9 +103,9 @@
       "cpu_total": 520,
       "gpu_total": 20,
       "gpu_idle": 0,
-      "pending": 122,
+      "pending": 124,
       "running": 18,
-      "cpu_load_per_core": 0.13
+      "cpu_load_per_core": 0.12
     },
     {
       "name": "GPU-L",
@@ -117,9 +117,9 @@
       "cpu_total": 1040,
       "gpu_total": 40,
       "gpu_idle": 0,
-      "pending": 18,
+      "pending": 20,
       "running": 2,
-      "cpu_load_per_core": 0.06
+      "cpu_load_per_core": 0.07
     },
     {
       "name": "GPU-LA",
@@ -133,7 +133,7 @@
       "gpu_idle": 0,
       "pending": 21,
       "running": 2,
-      "cpu_load_per_core": 0.13
+      "cpu_load_per_core": 0.12
     },
     {
       "name": "GPU-S",
@@ -147,7 +147,7 @@
       "gpu_idle": 0,
       "pending": 46,
       "running": 7,
-      "cpu_load_per_core": 0.06
+      "cpu_load_per_core": 0.07
     },
     {
       "name": "VM-GPU-L",
@@ -161,7 +161,7 @@
       "gpu_idle": 0,
       "pending": 6,
       "running": 4,
-      "cpu_load_per_core": 0.06
+      "cpu_load_per_core": 0.05
     },
     {
       "name": "DEF",
@@ -369,7 +369,7 @@
       "cpu_load": 0.0,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 146,
+      "pending": 148,
       "running": 0,
       "cpu_load_per_core": null
     },
