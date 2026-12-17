@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://lonsathing.github.io/hpc-job-progress/status.json; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://lonsathing.github.io/hpc-job-progress/status.json https://hpc-job-progress-20261101.lonsathing.chatgpt.site/api/refresh; base-uri 'none'; form-action 'none'; object-src 'none'">
   <title>HPC 作业进度</title>
   <style>
     :root {
@@ -83,11 +83,12 @@
     <div class="row">
       <label for="theme">外观</label>
       <select id="theme"><option value="system">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select>
-      <button class="icon" id="refresh" type="button" aria-label="刷新状态" title="刷新状态">
+      <button class="icon" id="refresh" type="button" aria-label="重新查询超算" title="重新查询超算">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 8A7 7 0 0 1 18 6l2 6M4 12l2 6a7 7 0 0 0 11.9-2"/></svg>
       </button>
     </div>
   </header>
+  <p class="muted" id="query" role="status" hidden></p>
   <p class="notice" id="notice" role="status" hidden></p>
   <div class="summary" id="summary" aria-label="我的作业概览"></div>
   <nav aria-label="看板视图">
@@ -245,10 +246,10 @@ function render() {
   renderPartitions();
 }
 
+let loading = false;
 async function load() {
-  const button = byId('refresh');
-  if (button.disabled) return;
-  button.disabled = true;
+  if (loading) return;
+  loading = true;
   try {
     const response = await fetch(`https://lonsathing.github.io/hpc-job-progress/status.json?t=${Date.now()}`, {
       cache: 'no-store', credentials: 'omit', signal: AbortSignal.timeout(12000)
@@ -256,11 +257,47 @@ async function load() {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.jobs) || !Number.isFinite(Date.parse(data.updated_at))) throw new Error('Invalid snapshot');
+    if (snapshot && Date.parse(data.updated_at) < Date.parse(snapshot.updated_at)) return;
     snapshot = data;
     render();
   } catch {
     if (!snapshot) byId('updated').textContent = '暂无采集数据';
     setNotice(snapshot ? '刷新失败，保留上次采集结果。' : '状态数据暂时不可用。');
+  } finally {
+    loading = false;
+  }
+}
+
+async function refresh() {
+  const button = byId('refresh');
+  if (button.disabled) return;
+  button.disabled = true;
+  const message = byId('query');
+  message.hidden = false;
+  message.textContent = '正在发送查询请求…';
+  const previous = Date.parse(snapshot?.updated_at) || 0;
+  try {
+    const response = await fetch('https://hpc-job-progress-20261101.lonsathing.chatgpt.site/api/refresh', {
+      method: 'POST', credentials: 'omit', signal: AbortSignal.timeout(12000)
+    });
+    if (!response.ok) throw new Error();
+    const { requested } = await response.json();
+    if (!Number.isSafeInteger(requested) || requested <= 0) throw new Error();
+    const deadline = Date.now() + 360000;
+    message.textContent = '已提交查询，等待超算采集和发布。连续请求会合并，可能需要几分钟。';
+    while (Date.now() < deadline) {
+      await load();
+      const stamp = Date.parse(snapshot?.updated_at);
+      if (stamp >= requested && stamp > previous) {
+        message.textContent = '超算查询已更新 · ' + when(snapshot.updated_at) + ' JST';
+        return;
+      }
+      await new Promise(resolve => setTimeout(resolve, 12000));
+    }
+    message.textContent = '等待新数据超时，请核对采集时间。';
+  } catch {
+    message.textContent = '未能确认查询请求，正在读取已发布的数据。';
+    await load();
   } finally {
     button.disabled = false;
   }
@@ -275,8 +312,9 @@ for (const button of document.querySelectorAll('[data-view]')) {
 byId('search').addEventListener('input', renderJobs);
 for (const id of ['kind', 'state', 'order']) byId(id).addEventListener('change', renderJobs);
 for (const id of ['partition-kind', 'partition-order']) byId(id).addEventListener('change', renderPartitions);
-byId('refresh').addEventListener('click', load);
+byId('refresh').addEventListener('click', refresh);
 load();
+if (performance.getEntriesByType('navigation')[0]?.type === 'reload') refresh();
 setInterval(() => { if (!document.hidden) load(); }, 60000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
 </script>
