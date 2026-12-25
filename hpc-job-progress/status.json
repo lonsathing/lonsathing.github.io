@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:30:01.931633+00:00",
+  "updated_at": "2026-12-25T19:45:01.380334+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -141,7 +141,7 @@
       "gpu_idle": 0,
       "pending": 128,
       "running": 22,
-      "cpu_load_per_core": 0.08
+      "cpu_load_per_core": 0.09
     },
     {
       "name": "GPU-1A",
@@ -169,7 +169,7 @@
       "gpu_idle": 0,
       "pending": 17,
       "running": 3,
-      "cpu_load_per_core": 0.08
+      "cpu_load_per_core": 0.09
     },
     {
       "name": "GPU-LA",
@@ -197,7 +197,7 @@
       "gpu_idle": 0,
       "pending": 46,
       "running": 10,
-      "cpu_load_per_core": 0.08
+      "cpu_load_per_core": 0.09
     },
     {
       "name": "VM-GPU-L",
@@ -217,29 +217,29 @@
       "name": "DEF",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 137,
-      "running": 233,
-      "cpu_load_per_core": 0.76
+      "pending": 135,
+      "running": 232,
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "LARGE",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 13,
       "running": 4,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "LECTURE",
@@ -259,183 +259,183 @@
       "name": "LONG",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 5,
       "running": 3,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "LONG-L",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 1,
       "running": 2,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "MS_Amorphous",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 0,
       "running": 0,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "MS_Castep",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 0,
       "running": 0,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "MS_Compass",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 0,
       "running": 0,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "MS_Dftbplus",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 0,
       "running": 0,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "MS_Dmol3",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 0,
       "running": 36,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "MS_Forcite",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 0,
       "running": 0,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "MatStudio",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 0,
       "running": 0,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "SINGLE",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 160,
+      "pending": 158,
       "running": 100,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "SMALL",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 62,
+      "pending": 61,
       "running": 27,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "TINY",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 62,
-      "running": 19,
-      "cpu_load_per_core": 0.76
+      "pending": 60,
+      "running": 18,
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "VM-CPU",
       "nodes": 42,
-      "idle_nodes": 36,
+      "idle_nodes": 37,
       "unavailable_nodes": 0,
-      "cpu_allocated": 164,
-      "cpu_idle": 1180,
+      "cpu_allocated": 132,
+      "cpu_idle": 1212,
       "cpu_total": 1344,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 1,
-      "running": 6,
-      "cpu_load_per_core": 0.08
+      "running": 5,
+      "cpu_load_per_core": 0.07
     },
     {
       "name": "VM-LM",
@@ -455,29 +455,29 @@
       "name": "X2LARGE",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 0,
       "running": 1,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     },
     {
       "name": "XLARGE",
       "nodes": 123,
       "idle_nodes": 0,
-      "unavailable_nodes": 24,
-      "cpu_allocated": 30365,
-      "cpu_idle": 115,
+      "unavailable_nodes": 23,
+      "cpu_allocated": 30246,
+      "cpu_idle": 191,
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 3,
       "running": 3,
-      "cpu_load_per_core": 0.76
+      "cpu_load_per_core": 0.74
     }
   ]
 }
