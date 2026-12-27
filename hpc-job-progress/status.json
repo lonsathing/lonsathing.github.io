@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:15:01.927303+00:00",
+  "updated_at": "2026-12-27T23:30:01.386962+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -220,18 +220,18 @@
       "gpu": "RTX PRO 6000 (24GB MIG)",
       "cpus": 1,
       "workload_type": "gpu",
-      "elapsed": "10:27:38",
+      "elapsed": "10:42:38",
       "scheduled_start": null,
       "reason": null,
-      "epoch": 18,
+      "epoch": 19,
       "total_epochs": 40,
-      "eta": "2026-12-28T19:12:35.819092+00:00",
-      "loss": 1.798135720094045,
+      "eta": "2026-12-28T18:38:46.436828+00:00",
+      "loss": 1.7909641769197253,
       "eval_epoch": 10,
       "recall": 0.3611343019707164,
       "precision": 0.35365610679418213,
       "chamfer": 0.01671185282633053,
-      "progress_current": 18,
+      "progress_current": 19,
       "progress_total": 40,
       "progress_label": "训练进度",
       "phase": null,
@@ -333,7 +333,7 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 318,
+      "pending": 317,
       "running": 118,
       "cpu_load_per_core": 0.79
     },
@@ -459,8 +459,8 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 7,
-      "running": 25,
+      "pending": 8,
+      "running": 24,
       "cpu_load_per_core": 0.79
     },
     {
@@ -501,8 +501,8 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 217,
-      "running": 93,
+      "pending": 218,
+      "running": 92,
       "cpu_load_per_core": 0.79
     },
     {
@@ -529,7 +529,7 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 105,
+      "pending": 106,
       "running": 2,
       "cpu_load_per_core": 0.79
     },
@@ -538,13 +538,13 @@
       "nodes": 42,
       "idle_nodes": 33,
       "unavailable_nodes": 0,
-      "cpu_allocated": 240,
-      "cpu_idle": 1104,
+      "cpu_allocated": 248,
+      "cpu_idle": 1096,
       "cpu_total": 1344,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 10,
-      "running": 8,
+      "pending": 14,
+      "running": 9,
       "cpu_load_per_core": 0.11
     },
     {
