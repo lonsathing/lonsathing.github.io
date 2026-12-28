@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:00:01.330936+00:00",
+  "updated_at": "2026-12-28T12:15:01.042965+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -38,12 +38,12 @@
       "gpu": "A100",
       "cpus": 26,
       "workload_type": "gpu",
-      "elapsed": "4:37:43",
+      "elapsed": "4:52:43",
       "scheduled_start": null,
       "reason": null,
       "epoch": 7,
       "total_epochs": 40,
-      "eta": "2026-12-29T09:38:56.548462+00:00",
+      "eta": "2026-12-29T09:53:56.243926+00:00",
       "loss": 2.1722126638889314,
       "eval_epoch": null,
       "recall": null,
@@ -65,12 +65,12 @@
       "gpu": "RTX PRO 6000 (24GB MIG)",
       "cpus": 1,
       "workload_type": "gpu",
-      "elapsed": "23:12:38",
+      "elapsed": "23:27:38",
       "scheduled_start": null,
       "reason": null,
       "epoch": 31,
       "total_epochs": 40,
-      "eta": "2026-12-28T20:32:06.289363+00:00",
+      "eta": "2026-12-28T20:47:05.984925+00:00",
       "loss": 1.7109022357728747,
       "eval_epoch": 30,
       "recall": 0.4113668731627577,
@@ -92,7 +92,7 @@
       "gpu": null,
       "cpus": 32,
       "workload_type": "cpu",
-      "elapsed": "1:43:28",
+      "elapsed": "1:58:28",
       "scheduled_start": null,
       "reason": null,
       "epoch": 0,
@@ -109,10 +109,10 @@
       "phase": null,
       "started_at": "2026-12-28T10:16:33+00:00",
       "allocated_gib": 200.0,
-      "cpu_seconds": 60455,
-      "rss_gib": 63.953,
-      "task_peak_gib": 89.929,
-      "cpu_percent": 28.0,
+      "cpu_seconds": 68880,
+      "rss_gib": 98.543,
+      "task_peak_gib": 98.543,
+      "cpu_percent": 29.3,
       "cpu_window": 900,
       "idle_seconds": 0,
       "activity": "计算活跃"
@@ -143,7 +143,7 @@
       "cpu_total": 520,
       "gpu_total": 20,
       "gpu_idle": 0,
-      "pending": 161,
+      "pending": 163,
       "running": 17,
       "cpu_load_per_core": 0.1
     },
@@ -171,7 +171,7 @@
       "cpu_total": 520,
       "gpu_total": 20,
       "gpu_idle": 0,
-      "pending": 17,
+      "pending": 18,
       "running": 2,
       "cpu_load_per_core": 0.1
     },
@@ -199,7 +199,7 @@
       "cpu_total": 128,
       "gpu_total": 4,
       "gpu_idle": 0,
-      "pending": 21,
+      "pending": 23,
       "running": 4,
       "cpu_load_per_core": 0.02
     },
@@ -213,8 +213,8 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 328,
-      "running": 121,
+      "pending": 331,
+      "running": 122,
       "cpu_load_per_core": 0.85
     },
     {
@@ -381,7 +381,7 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 184,
+      "pending": 183,
       "running": 100,
       "cpu_load_per_core": 0.85
     },
@@ -409,7 +409,7 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 130,
+      "pending": 128,
       "running": 0,
       "cpu_load_per_core": 0.85
     },
@@ -423,9 +423,9 @@
       "cpu_total": 1344,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 8,
+      "pending": 9,
       "running": 10,
-      "cpu_load_per_core": 0.18
+      "cpu_load_per_core": 0.17
     },
     {
       "name": "VM-LM",
@@ -437,9 +437,9 @@
       "cpu_total": 96,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 12,
+      "pending": 11,
       "running": 2,
-      "cpu_load_per_core": 0.52
+      "cpu_load_per_core": 0.85
     },
     {
       "name": "X2LARGE",
