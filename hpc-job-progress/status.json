@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:45:01.099755+00:00",
+  "updated_at": "2026-12-31T08:00:02.007312+00:00",
   "refresh_seconds": 900,
   "jobs": [
     {
@@ -12,7 +12,7 @@
       "gpu": null,
       "cpus": 2,
       "workload_type": "cpu",
-      "elapsed": "2:06:01",
+      "elapsed": "2:21:02",
       "scheduled_start": null,
       "reason": null,
       "epoch": 0,
@@ -30,11 +30,11 @@
       "started_at": "2026-12-31T05:39:00+00:00",
       "project": "everything-CAD",
       "allocated_gib": 8.0,
-      "cpu_seconds": 8816,
-      "rss_gib": 1.272,
-      "task_peak_gib": 1.295,
-      "cpu_percent": 49.9,
-      "cpu_window": 900,
+      "cpu_seconds": 9717,
+      "rss_gib": 1.286,
+      "task_peak_gib": 1.31,
+      "cpu_percent": 50.0,
+      "cpu_window": 901,
       "idle_seconds": 0,
       "activity": "计算活跃"
     },
@@ -48,7 +48,7 @@
       "gpu": null,
       "cpus": 2,
       "workload_type": "cpu",
-      "elapsed": "2:06:01",
+      "elapsed": "2:21:02",
       "scheduled_start": null,
       "reason": null,
       "epoch": 0,
@@ -66,11 +66,11 @@
       "started_at": "2026-12-31T05:39:00+00:00",
       "project": "everything-CAD",
       "allocated_gib": 8.0,
-      "cpu_seconds": 8836,
-      "rss_gib": 1.169,
+      "cpu_seconds": 9737,
+      "rss_gib": 1.192,
       "task_peak_gib": 1.225,
       "cpu_percent": 50.0,
-      "cpu_window": 900,
+      "cpu_window": 901,
       "idle_seconds": 0,
       "activity": "计算活跃"
     },
@@ -284,7 +284,7 @@
       "gpu_idle": 1,
       "pending": 128,
       "running": 17,
-      "cpu_load_per_core": 0.03
+      "cpu_load_per_core": 0.04
     },
     {
       "name": "GPU-L",
@@ -312,7 +312,7 @@
       "gpu_idle": 1,
       "pending": 23,
       "running": 2,
-      "cpu_load_per_core": 0.03
+      "cpu_load_per_core": 0.04
     },
     {
       "name": "GPU-S",
@@ -352,8 +352,8 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 197,
-      "running": 172,
+      "pending": 186,
+      "running": 182,
       "cpu_load_per_core": 0.88
     },
     {
@@ -382,7 +382,7 @@
       "gpu_idle": null,
       "pending": 0,
       "running": 1,
-      "cpu_load_per_core": 0.94
+      "cpu_load_per_core": 0.89
     },
     {
       "name": "LONG",
@@ -478,8 +478,8 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 42,
-      "running": 31,
+      "pending": 45,
+      "running": 28,
       "cpu_load_per_core": 0.88
     },
     {
@@ -520,8 +520,8 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 112,
-      "running": 94,
+      "pending": 109,
+      "running": 92,
       "cpu_load_per_core": 0.88
     },
     {
@@ -534,8 +534,8 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 103,
-      "running": 25,
+      "pending": 102,
+      "running": 23,
       "cpu_load_per_core": 0.88
     },
     {
@@ -548,37 +548,37 @@
       "cpu_total": 31488,
       "gpu_total": 0,
       "gpu_idle": null,
-      "pending": 130,
-      "running": 14,
+      "pending": 127,
+      "running": 15,
       "cpu_load_per_core": 0.88
     },
     {
       "name": "VM-CPU",
       "nodes": 42,
-      "idle_nodes": 33,
+      "idle_nodes": 34,
       "unavailable_nodes": 0,
-      "cpu_allocated": 226,
-      "cpu_idle": 1118,
+      "cpu_allocated": 224,
+      "cpu_idle": 1120,
       "cpu_total": 1344,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 3,
-      "running": 8,
-      "cpu_load_per_core": 0.1
+      "running": 7,
+      "cpu_load_per_core": 0.11
     },
     {
       "name": "VM-LM",
       "nodes": 1,
       "idle_nodes": 0,
       "unavailable_nodes": 0,
-      "cpu_allocated": 96,
-      "cpu_idle": 0,
+      "cpu_allocated": 8,
+      "cpu_idle": 88,
       "cpu_total": 96,
       "gpu_total": 0,
       "gpu_idle": null,
       "pending": 0,
-      "running": 2,
-      "cpu_load_per_core": 0.93
+      "running": 1,
+      "cpu_load_per_core": 0.26
     },
     {
       "name": "X2LARGE",
