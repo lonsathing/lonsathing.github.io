@@ -97,7 +97,7 @@
   </nav>
   <section id="mine" aria-label="我的作业">
     <div class="toolbar">
-      <input id="search" type="search" aria-label="搜索作业" placeholder="项目、作业名、ID 或节点">
+      <input id="search" type="search" aria-label="搜索作业" placeholder="作业、节点或 GPU">
       <select id="kind" aria-label="资源类型"><option value="all">全部类型</option><option value="cpu">CPU</option><option value="gpu">GPU</option></select>
       <select id="state" aria-label="作业状态"><option value="all">全部状态</option><option value="RUNNING">运行中</option><option value="PENDING">排队中</option><option value="other">其他状态</option></select>
       <select id="order" aria-label="排序"><option value="default">状态排序</option><option value="eta">预计时间最早</option><option value="progress">进度最高</option></select>
@@ -127,6 +127,7 @@ const when = value => Number.isFinite(Date.parse(value)) ? dateFormat.format(new
 const metric = (label, value) => Number.isFinite(value) ? `<span>${label} <strong>${value.toFixed(5)}</strong></span>` : '';
 const typeOf = job => job.workload_type || (job.gpu || /GPU/i.test(job.partition) ? 'gpu' : 'cpu');
 const statusLabel = {RUNNING: '运行中', PENDING: '排队中'};
+const tasksOf = job => Number.isSafeInteger(job.tasks) && job.tasks > 0 ? job.tasks : 1;
 const statusRank = state => state === 'RUNNING' ? 0 : state === 'PENDING' ? 1 : 2;
 const estimate = job => job.state === 'PENDING' ? job.scheduled_start : job.eta;
 let snapshot;
@@ -184,7 +185,7 @@ function renderJob(job) {
   const details = facts.filter(Boolean).join('');
   return `<article class="job">
     <div class="job-top">
-      <div><h3>${[job.project, job.name].filter(Boolean).map(escapeHtml).join(' · ')}</h3><p class="muted">${[job.id, job.partition, job.node, resource].filter(Boolean).map(escapeHtml).join(' · ')}</p></div>
+      <div><h3>${[job.project, job.name].filter(Boolean).map(escapeHtml).join(' · ')}</h3><p class="muted">${[job.id, job.partition, job.node, resource, tasksOf(job) > 1 ? `${count(tasksOf(job))} 个数组任务` : ''].filter(Boolean).map(escapeHtml).join(' · ')}</p></div>
       <div><div class="state ${stateClass}">${escapeHtml(statusLabel[job.state] || job.state)}</div>
       <p class="muted">${job.state === 'PENDING' ? '预计开始' : '预计结束'} ${when(estimate(job))}</p></div>
     </div>
@@ -206,7 +207,7 @@ function renderJobs() {
   const jobs = snapshot.jobs.filter(job => {
     if (kind !== 'all' && typeOf(job) !== kind) return false;
     if (state === 'other' ? statusRank(job.state) !== 2 : state !== 'all' && job.state !== state) return false;
-    return [job.project, job.name, job.id, job.node, job.partition].some(value => String(value ?? '').toLowerCase().includes(query));
+    return [job.project, job.name, job.id, job.node, job.partition, job.gpu].some(value => String(value ?? '').toLowerCase().includes(query));
   });
   jobs.sort((a, b) => {
     if (order === 'eta') return (Date.parse(estimate(a)) || Infinity) - (Date.parse(estimate(b)) || Infinity);
@@ -252,7 +253,7 @@ function render() {
   const next = Math.min(...waiting.map(job => Date.parse(job.scheduled_start) || Infinity));
   byId('updated').textContent = `采集于 ${when(snapshot.updated_at)} JST · 每 ${Math.round(interval / 60)} 分钟`;
   byId('summary').innerHTML = `<div class="stat"><span class="muted">运行中</span><strong class="number">${active.length}</strong><span class="muted">CPU ${cpu} · GPU ${active.length - cpu}</span></div>
-    <div class="stat"><span class="muted">排队中</span><strong class="number">${waiting.length}</strong></div>
+    <div class="stat"><span class="muted">排队中</span><strong class="number">${count(waiting.reduce((sum, job) => sum + tasksOf(job), 0))}</strong></div>
     <div class="stat"><span class="muted">最早预计开跑</span><strong class="number">${Number.isFinite(next) ? dateFormat.format(next) : '暂无'}</strong></div>`;
   const stale = Date.now() - Date.parse(snapshot.updated_at) > interval * 2000;
   setNotice(stale ? '数据超过两个采集周期未更新，以下为上次采集结果。' : '');
